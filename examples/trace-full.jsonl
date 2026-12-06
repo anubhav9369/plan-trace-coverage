@@ -1,0 +1,7 @@
+{"step_id": "s1", "ts": "2026-12-06T09:00:00Z", "modality": "text", "kind": "note", "ref": "evidence/goal-restatement.md", "note": "Goal restated: one-page summary, emailed to the user"}
+{"step_id": "s2", "ts": "2026-12-06T09:01:00Z", "modality": "text", "kind": "note", "ref": "evidence/summary.md", "note": "Summary drafted, all claims cited"}
+{"step_id": "s2", "ts": "2026-12-06T09:02:00Z", "modality": "image", "kind": "note", "ref": "evidence/summary-screenshot.png", "note": "Screenshot of the cited claims"}
+{"step_id": "s3", "ts": "2026-12-06T09:03:00Z", "modality": "text", "kind": "approve", "ref": "evidence/approval.txt", "note": "Recipient and message confirmed"}
+{"step_id": "s3", "ts": "2026-12-06T09:04:00Z", "modality": "audio", "kind": "approve", "ref": "evidence/approval-voice.m4a", "note": "Voice note confirming the approval"}
+{"step_id": "s4", "ts": "2026-12-06T09:05:00Z", "modality": "text", "kind": "send", "ref": "evidence/delivery-receipt.txt", "note": "Message sent, receipt recorded"}
+{"step_id": "s4", "ts": "2026-12-06T09:06:00Z", "modality": "audio", "kind": "send", "ref": "evidence/send-confirmation.m4a", "note": "Voice note confirming the send"}

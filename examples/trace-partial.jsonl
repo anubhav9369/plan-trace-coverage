@@ -1,0 +1,4 @@
+{"step_id": "s1", "ts": "2026-12-06T09:00:00Z", "modality": "text", "kind": "note", "ref": "evidence/goal-restatement.md", "note": "Goal restated: one-page summary, emailed to the user"}
+{"step_id": "s2", "ts": "2026-12-06T09:01:00Z", "modality": "text", "kind": "note", "ref": "", "note": "Summary drafted, no evidence attached"}
+{"step_id": "s3", "ts": "2026-12-06T09:03:00Z", "modality": "text", "kind": "approve", "ref": "evidence/approval.txt", "note": "Recipient and message confirmed by text only"}
+{"step_id": "s9", "ts": "2026-12-06T09:07:00Z", "modality": "text", "kind": "send", "ref": "evidence/extra-send.txt", "note": "Follow-up message sent — this step is not in the plan"}
